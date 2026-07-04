@@ -1,0 +1,53 @@
+# macOS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated experiment outputs
+outputs/
+output/
+method2_outputs/
+style_transfer_baseline_outputs/
+*_outputs/
+*_guidance_log.json
+method2_metrics.csv
+method2_summary.csv
+
+# Large model/data artifacts
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.7z
+hf_cache/
+cache/
+data/
+datasets/
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+token.json

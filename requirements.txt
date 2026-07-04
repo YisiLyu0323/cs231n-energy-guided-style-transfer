@@ -1,0 +1,13 @@
+accelerate==1.2.1
+diffusers==0.32.2
+huggingface_hub==0.26.5
+lpips==0.1.4
+numpy==1.26.4
+pillow==10.4.0
+pytest
+safetensors==0.4.5
+torch
+torchvision
+tqdm
+transformers==4.46.3
+git+https://github.com/openai/CLIP.git
